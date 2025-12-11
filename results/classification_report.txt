@@ -1,0 +1,10 @@
+                                 precision    recall  f1-score   support
+
+          Tomato - Early Blight       1.00      1.00      1.00        48
+               Tomato - Healthy       1.00      1.00      1.00        49
+           Tomato - Late Blight       0.98      1.00      0.99        47
+Tomato - Yellow Leaf Curl Virus       1.00      0.98      0.99        49
+
+                       accuracy                           0.99       193
+                      macro avg       0.99      0.99      0.99       193
+                   weighted avg       0.99      0.99      0.99       193
